@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640">
+<title>Volunteer Appreciation Award — reconstructed bilingual template</title>
+<defs><pattern id="trim" width="80" height="40" patternUnits="userSpaceOnUse"><path d="M0 10l10-10 10 10-10 10zM0 30l10-10 10 10-10 10z" fill="#008452"/><path d="M20 10l10-10 10 10-10 10zM60 30l10-10 10 10-10 10z" fill="#e33439"/><path d="M40 10l10-10 10 10-10 10zM20 30l10-10 10 10-10 10zM60 10l10-10 10 10-10 10zM40 30l10-10 10 10-10 10z" fill="#2160ad"/></pattern></defs>
+<rect width="900" height="640" fill="#fff"/><rect x="25" y="25" width="850" height="590" fill="none" stroke="#202020" stroke-width="2"/>
+<path d="M50 40h800v40H50zM50 560h800v40H50z" fill="url(#trim)"/>
+<g text-anchor="middle" x="450" font-family="Georgia,serif" fill="#151515"><text x="450" y="163" font-size="49" font-weight="bold" fill="#1d5ca9">Volunteer Appreciation Award</text><text x="450" y="208" font-size="30" font-weight="bold">Prix de reconnaissance des bénévoles</text>
+<text x="450" y="274" font-size="23">Présenté à   /   Presented to</text><text x="450" y="353" font-size="53" font-style="italic">[ Nom / Name ]</text><path d="M142 382h616" stroke="#d9b943" stroke-width="3"/>
+<text x="450" y="434" font-size="21">En reconnaissance de votre engagement envers la communauté.</text><text x="450" y="471" font-size="21">In recognition of your service to the community.</text><text x="450" y="530" font-family="Arial,sans-serif" font-size="16" letter-spacing="3" fill="#505c71">MODÈLE  /  SAMPLE</text></g></svg>
