@@ -1,0 +1,98 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F0 3 0 R /F1 4 0 R >> >> /Contents 6 0 R /Annots [<< /Type /Annot /Subtype /Link /Rect [108.64 726 229.51 737] /Border [0 0 0] /A << /S /URI /URI (mailto:samuel.kinyua@mail.mcgill.ca) >> >> << /Type /Annot /Subtype /Link /Rect [245.51 726 279.71 737] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/samkiny/) >> >> << /Type /Annot /Subtype /Link /Rect [295.71 726 328.83 737] /Border [0 0 0] /A << /S /URI /URI (https://samuel-kinyua.vercel.app/) >> >> << /Type /Annot /Subtype /Link /Rect [344.83 726 372.90999999999997 737] /Border [0 0 0] /A << /S /URI /URI (https://github.com/Triba1-Chief) >> >>] >>
+endobj
+6 0 obj
+<< /Length 6427 >>
+stream
+BT 0.09 0.14 0.20 rg /F1 21 Tf 38.00 746.00 Td (Samuel Kinyua) Tj ET
+BT 0.02 0.32 0.36 rg /F0 9 Tf 39.00 728.00 Td (Montréal, QC) Tj ET
+BT 0.02 0.32 0.36 rg /F0 9 Tf 108.64 728.00 Td (samuel.kinyua@mail.mcgill.ca) Tj ET
+BT 0.02 0.32 0.36 rg /F0 9 Tf 245.51 728.00 Td (LinkedIn) Tj ET
+BT 0.02 0.32 0.36 rg /F0 9 Tf 295.71 728.00 Td (Portfolio) Tj ET
+BT 0.02 0.32 0.36 rg /F0 9 Tf 344.83 728.00 Td (GitHub) Tj ET
+BT 0.02 0.32 0.36 rg /F1 10 Tf 38.00 704.00 Td (EDUCATION) Tj ET
+0.02 0.32 0.36 RG 0.6 w 38 700 m 574 700 l S
+BT 0.09 0.14 0.20 rg /FTrue 11.6 Tf 38.00 678.43 Td (Bachelor of Arts, Major in Computer Science - McGill University | Expected 2027) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 38.00 662.89 Td (Minors: Economics and Psychology.) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 38.00 647.35 Td (Coursework: Data Structures and Algorithms, Software Design, Computer Systems, Software Systems,) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 38.00 634.01 Td (Financial Instruments) Tj ET
+BT 0.02 0.32 0.36 rg /F1 10 Tf 38.00 618.01 Td (SKILLS) Tj ET
+0.02 0.32 0.36 RG 0.6 w 38 614.014 m 574 614.014 l S
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 38.00 595.48 Td (Technical: Python, Java, SQL, C, Git, Linux, UML) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 38.00 579.94 Td (Data: Pandas, NumPy, scikit-learn) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 38.00 564.40 Td (Consulting & Systems: Technical troubleshooting, software testing, process improvement, problem) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 38.00 551.06 Td (diagnosis, stakeholder coordination) Tj ET
+BT 0.02 0.32 0.36 rg /F1 10 Tf 38.00 535.06 Td (EXPERIENCE) Tj ET
+0.02 0.32 0.36 RG 0.6 w 38 531.062 m 574 531.062 l S
+BT 0.09 0.14 0.20 rg /FTrue 11.6 Tf 38.00 509.49 Td (TEAM Mentor – McGill University | 2024 – Present) Tj ET
+BT 0.02 0.32 0.36 rg /F1 11.4 Tf 39.00 495.89 Td (•) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 48.00 493.95 Td (Support 300+ students in introductory programming through office hours, email, and online discussion) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 48.00 480.61 Td (boards, translating technical concepts into clear, actionable guidance.) Tj ET
+BT 0.02 0.32 0.36 rg /F1 11.4 Tf 39.00 467.01 Td (•) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 48.00 465.08 Td (Resolve 100+ student questions weekly within 24 hours by diagnosing programming and systems) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 48.00 451.74 Td (problems and adapting explanations to different levels of technical experience.) Tj ET
+BT 0.02 0.32 0.36 rg /F1 11.4 Tf 39.00 438.14 Td (•) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 48.00 436.20 Td (Test programming assignments before release, identifying functionality and clarity issues that improve) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 48.00 422.86 Td (course materials and reduce avoidable student friction.) Tj ET
+BT 0.09 0.14 0.20 rg /FTrue 11.6 Tf 38.00 404.29 Td (Assistant Teacher - Strathmore School, Nairobi | May–Dec 2021) Tj ET
+BT 0.02 0.32 0.36 rg /F1 11.4 Tf 39.00 390.69 Td (•) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 48.00 388.75 Td (Performed regular classroom and computer-lab technology checks and troubleshot hardware/software) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 48.00 375.41 Td (issues for staff and students, minimizing recurring instructional disruptions.) Tj ET
+BT 0.09 0.14 0.20 rg /FTrue 11.6 Tf 38.00 356.84 Td (Event Planning Volunteer – Des Collines Health Foundation | 2023) Tj ET
+BT 0.02 0.32 0.36 rg /F1 11.4 Tf 39.00 343.24 Td (•) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 48.00 341.30 Td (Helped draft a bilingual invitation and translated volunteer interviews into short recognition profiles.) Tj ET
+BT 0.02 0.32 0.36 rg /F1 10 Tf 38.00 325.30 Td (PROJECTS) Tj ET
+0.02 0.32 0.36 RG 0.6 w 38 321.30399999999986 m 574 321.30399999999986 l S
+BT 0.09 0.14 0.20 rg /FTrue 11.6 Tf 38.00 299.73 Td (C.R.I.S.E.S | Economic stress analysis · Python, scikit-learn, Streamlit) Tj ET
+BT 0.02 0.32 0.36 rg /F1 11.4 Tf 39.00 286.13 Td (•) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 48.00 284.19 Td (Worked with a team to analyze changes in economic indicators and compare patterns of financial) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 48.00 270.86 Td (stress.) Tj ET
+BT 0.02 0.32 0.36 rg /F1 11.4 Tf 39.00 257.26 Td (•) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 48.00 255.32 Td (Compared model limitations with teammates and used Streamlit to examine country trends.) Tj ET
+BT 0.09 0.14 0.20 rg /FTrue 11.6 Tf 38.00 236.75 Td (Savings & Credit Cooperative \(SACCO\) Management Platform - Java) Tj ET
+BT 0.02 0.32 0.36 rg /F1 11.4 Tf 39.00 223.15 Td (•) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 48.00 221.21 Td (Developed a cooperative financial-management application supporting members, contributions,) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 48.00 207.87 Td (savings, loans, repayments, guarantors, and transaction workflows.) Tj ET
+BT 0.02 0.32 0.36 rg /F1 11.4 Tf 39.00 194.27 Td (•) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 48.00 192.33 Td (Translated cooperative-finance requirements into structured system workflows and object-oriented) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 48.00 178.99 Td (components, focusing on clear user processes and maintainable business logic.) Tj ET
+BT 0.02 0.32 0.36 rg /F1 10 Tf 38.00 162.99 Td (LEADERSHIP) Tj ET
+0.02 0.32 0.36 RG 0.6 w 38 158.9939999999999 m 574 158.9939999999999 l S
+BT 0.09 0.14 0.20 rg /FTrue 11.6 Tf 38.00 137.42 Td (Vice President Events, NSBE McGill – McGill University | 2025 - Present) Tj ET
+BT 0.02 0.32 0.36 rg /F1 11.4 Tf 39.00 123.82 Td (•) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 48.00 121.88 Td (Lead planning for the annual Black Legacy Dinner, coordinating logistics, catering, promotion,) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 48.00 108.55 Td (speakers, and stakeholder communication while managing a CAD 10,000 budget.) Tj ET
+BT 0.02 0.32 0.36 rg /F1 11.4 Tf 39.00 94.95 Td (•) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 48.00 93.01 Td (Delegate and track work across a 15-person volunteer team and multiple event workstreams, keeping) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 48.00 79.67 Td (deliverables on schedule and resolving operational constraints.) Tj ET
+BT 0.02 0.32 0.36 rg /F1 11.4 Tf 39.00 66.07 Td (•) Tj ET
+BT 0.09 0.14 0.20 rg /FFalse 11.4 Tf 48.00 64.13 Td (Worked with student groups and external partners to plan and promote chapter events.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000212 00000 n 
+0000000314 00000 n 
+0000001027 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+7505
+%%EOF

@@ -4,7 +4,8 @@ const projects=[
 ['Assignments','Java · OCaml · C','Assignments','McGill coursework in algorithms, software design and databases.'],
 ['Savings-and-Credit-Cooperative-Management-Platform','Java · Spring Boot','SACCO','A savings and credit cooperative management system built with Spring Boot and Thymeleaf.'],
 ['Code_Demo','Python','Code_Demo','Word puzzles and tests covering all 2,016 pairs of queen positions on a chessboard.'],
-['triba1-chief.github.io','HTML · CSS · JavaScript','Dashboard','The source for this dashboard and its interactive contribution calendar.']]
+['triba1-chief.github.io','HTML · CSS · JavaScript','Portfolio','The source for this portfolio, project map and interactive contribution calendar.']]
+document.querySelectorAll('details nav a').forEach(a=>a.addEventListener('click',()=>a.closest('details').open=false))
 function select(button){
  document.querySelectorAll('.map button').forEach(b=>b.setAttribute('aria-pressed',b===button))
  const [repo,tag,title,desc]=projects[button.dataset.id]
