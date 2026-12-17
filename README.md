@@ -2,6 +2,6 @@
 
 [Open the portfolio](https://triba1-chief.github.io/)
 
-GitHub Pages serves the root of main. Edit index.html for portfolio content, style.css for layout, and app.js for the project map and activity. Replace Samuel-Kinyua-Resume.pdf in place to preserve shared links. No build step required.
+GitHub Pages serves the root of main. The site uses static HTML, CSS and JavaScript. No build or API key is required. Keep Samuel-Kinyua-Resume.pdf at its current path for existing links.
 
-The page started from a static React render. GitHub REST and github-contributions-api.jogruber.de provide public statistics on load and every 30 minutes while visible. A dated fallback covers outages. No API keys or analytics scripts.
+The contribution calendar requests public data from github-contributions-api.jogruber.de when opened. A dated snapshot covers outages. The repository map is curated. The NoteShare description covers individual contributions to a team project. Volunteer examples are reconstructions.
